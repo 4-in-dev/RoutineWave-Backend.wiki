@@ -1,4 +1,4 @@
-## RoutineWave Project
+## RoutineWave 프로젝트 소개
 
 <br>
 
@@ -34,7 +34,7 @@
 <br>
 <br>
 
-<h2>Stacks</h2>
+<h2>기술스택</h2>
 <div align='center'>
 
   <br> 
@@ -63,7 +63,7 @@
 <br>
 <br>
 
-<h2>Team Members & Rules</h2>
+<h2>팀 멤버구성 및 규칙</h2>
 
 <br>
 
